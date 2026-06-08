@@ -1,0 +1,85 @@
+{
+  "projects": [
+    {
+      "projectId": "gmeH6XgPaBtkt51HunAo4g",
+      "version": "18.30.0",
+      "dependencies": {},
+      "lang": "ts",
+      "fileLocks": [
+        {
+          "assetId": "gmeH6XgPaBtkt51HunAo4g",
+          "type": "projectCss",
+          "checksum": "06f5c23ae2592ee7a4f60c445b874bf1"
+        },
+        {
+          "assetId": "gmeH6XgPaBtkt51HunAo4g",
+          "checksum": "12432bceef704021122cb8b3d2017760",
+          "type": "projectModule"
+        },
+        {
+          "assetId": "gmeH6XgPaBtkt51HunAo4g",
+          "checksum": "f29d1fe9090eb3fe0cb986d9553233a6",
+          "type": "styleTokensProvider"
+        }
+      ],
+      "codegenVersion": "0.0.3"
+    },
+    {
+      "projectId": "pMfZ8RTq5sruWbnv6Gd6kN",
+      "version": "latest",
+      "dependencies": {
+        "gmeH6XgPaBtkt51HunAo4g": "18.30.0"
+      },
+      "lang": "ts",
+      "fileLocks": [
+        {
+          "assetId": "pMfZ8RTq5sruWbnv6Gd6kN",
+          "type": "projectCss",
+          "checksum": "5b0fbfa4e9a2acb00774a782e05d5f31"
+        },
+        {
+          "assetId": "pMfZ8RTq5sruWbnv6Gd6kN",
+          "checksum": "2bb73578d5ae79ccce5a9ff56aaa8e93",
+          "type": "projectModule"
+        },
+        {
+          "assetId": "pMfZ8RTq5sruWbnv6Gd6kN",
+          "checksum": "c49637fcda2bd7a3bc1ca289560cef96",
+          "type": "styleTokensProvider"
+        },
+        {
+          "type": "renderModule",
+          "assetId": "tk9feT29aWkm",
+          "checksum": "a2f09e7b986d4082ffaf84c9944b3899"
+        },
+        {
+          "type": "cssRules",
+          "assetId": "tk9feT29aWkm",
+          "checksum": "a2f09e7b986d4082ffaf84c9944b3899"
+        },
+        {
+          "type": "renderModule",
+          "assetId": "KXIZdykTr0Ce",
+          "checksum": "456ac1f29056bea7900a165fefe995be"
+        },
+        {
+          "type": "cssRules",
+          "assetId": "KXIZdykTr0Ce",
+          "checksum": "456ac1f29056bea7900a165fefe995be"
+        },
+        {
+          "type": "icon",
+          "assetId": "kMVaHtrqMDsY",
+          "checksum": "69a8c05bf2d253ed30df3fefbda5d9a3"
+        },
+        {
+          "type": "icon",
+          "assetId": "x_ucYq_O8s5Z",
+          "checksum": "71a69f4352fe95a5d72bd980ba6a59e5"
+        }
+      ],
+      "codegenVersion": "0.0.3"
+    }
+  ],
+  "cliVersion": "0.1.364"
+}
